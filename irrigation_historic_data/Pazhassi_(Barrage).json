@@ -16,6 +16,19 @@
     "longitude": 75.6275,
     "data": [
         {
+            "date": "22.12.2026",
+            "waterLevel": "25.00",
+            "liveStorage": "36.84",
+            "storagePercentage": "75%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "0.00",
+            "outflow": "0.00",
+            "rainfall": "",
+            "remarks": "Yellow മǰ Dams that currently release controlled amounts of water for irrigation purposes or as a precautionary measure"
+        },
+        {
             "date": "21.12.2026",
             "waterLevel": "25.05",
             "liveStorage": "37.24",
