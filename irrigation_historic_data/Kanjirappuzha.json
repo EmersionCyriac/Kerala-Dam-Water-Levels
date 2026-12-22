@@ -16,6 +16,19 @@
     "longitude": 76.5333,
     "data": [
         {
+            "date": "21.12.2026",
+            "waterLevel": "95.86",
+            "liveStorage": "61.67",
+            "storagePercentage": "87%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "2.02",
+            "outflow": "2.02",
+            "rainfall": "",
+            "remarks": "River sluice opened @2cm"
+        },
+        {
             "date": "19.12.2026",
             "waterLevel": "95.91",
             "liveStorage": "61.95",

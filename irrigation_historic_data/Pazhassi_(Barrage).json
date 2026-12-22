@@ -16,6 +16,19 @@
     "longitude": 75.6275,
     "data": [
         {
+            "date": "21.12.2026",
+            "waterLevel": "25.05",
+            "liveStorage": "37.24",
+            "storagePercentage": "76%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "68.45",
+            "outflow": "68.45",
+            "rainfall": "",
+            "remarks": "4/16 spillway shutters opened @30cm each. Yellow മǰ Dams that currently release controlled amounts of water for irrigation purposes or as a precautionary measure"
+        },
+        {
             "date": "19.12.2026",
             "waterLevel": "26.22",
             "liveStorage": "46.66",
