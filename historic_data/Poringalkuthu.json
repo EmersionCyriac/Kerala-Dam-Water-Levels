@@ -13,6 +13,18 @@
     "longitude": 76.6344,
     "data": [
         {
+            "date": "23.12.2026",
+            "waterLevel": "412.75",
+            "liveStorage": "6.11",
+            "storagePercentage": "20.17",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "0",
+            "totalOutflow": "",
+            "rainfall": "",
+            "remarks": "All crest gates and Sluice gates are in closed condition."
+        },
+        {
             "date": "22.12.2026",
             "waterLevel": "412.95",
             "liveStorage": "6.38",
