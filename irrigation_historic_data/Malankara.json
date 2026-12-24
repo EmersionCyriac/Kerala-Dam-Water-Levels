@@ -16,6 +16,19 @@
     "longitude": 76.625,
     "data": [
         {
+            "date": "24.12.2026",
+            "waterLevel": "41.64",
+            "liveStorage": "35.56",
+            "storagePercentage": "96%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "25.92",
+            "outflow": "25.92",
+            "rainfall": "",
+            "remarks": "1/6 spillway shutter opened @10cm, Outflow for Drinking Water. 2/2 River sluice opened @10cm each"
+        },
+        {
             "date": "23.12.2026",
             "waterLevel": "41.70",
             "liveStorage": "35.80",
