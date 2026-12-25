@@ -16,6 +16,19 @@
     "longitude": 77.0722,
     "data": [
         {
+            "date": "24.12.2026",
+            "waterLevel": "108.75",
+            "liveStorage": "355.00",
+            "storagePercentage": "69%",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "",
+            "totalOutflow": "5.07",
+            "outflow": "5.07",
+            "rainfall": "",
+            "remarks": "Outflow for power generation."
+        },
+        {
             "date": "23.12.2026",
             "waterLevel": "108.82",
             "liveStorage": "356.40",
