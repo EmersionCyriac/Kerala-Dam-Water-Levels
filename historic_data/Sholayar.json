@@ -13,6 +13,18 @@
     "longitude": 76.7342,
     "data": [
         {
+            "date": "25.12.2026",
+            "waterLevel": "808.12",
+            "liveStorage": "118.47",
+            "storagePercentage": "79.46",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "0",
+            "totalOutflow": "",
+            "rainfall": "",
+            "remarks": ""
+        },
+        {
             "date": "24.12.2026",
             "waterLevel": "808.21",
             "liveStorage": "119.19",
