@@ -13,6 +13,18 @@
     "longitude": 75.925,
     "data": [
         {
+            "date": "25.12.2026",
+            "waterLevel": "755.23",
+            "liveStorage": "26.97",
+            "storagePercentage": "79.38",
+            "inflow": "",
+            "powerHouseDischarge": "",
+            "spillwayRelease": "0",
+            "totalOutflow": "",
+            "rainfall": "",
+            "remarks": "All spillway gates are in closed position"
+        },
+        {
             "date": "24.12.2026",
             "waterLevel": "754.90",
             "liveStorage": "26.13",
